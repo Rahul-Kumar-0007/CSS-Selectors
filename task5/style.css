@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 30px;
+    color: #222;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+.login {
+    text-decoration: none;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+/* Left Content */
+.hero-content {
+    width: 55%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.4;
+    color: #25263b;
+}
+
+.hero-content h1 span {
+    color: #3498db;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #777;
+    margin-top: 15px;
+}
+
+.hero-content button {
+    margin-top: 30px;
+    padding: 17px 35px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background-color: #2176b5;
+}
+
+/* Right Image */
+.hero-image {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        max-width: 280px;
+    }
+}
